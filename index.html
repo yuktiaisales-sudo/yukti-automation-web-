@@ -612,6 +612,83 @@
 }
 </style>
 
+/* ===== WATI PRICING ALIGNMENT FIX ===== */
+
+.wati-card,
+.wati-pricing,
+.wati-price-grid,
+.wati-price-box {
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.wati-price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+}
+
+.wati-price-box {
+    width: 100%;
+    padding: 20px 8px;
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
+.wati-price-box h3 {
+    font-size: clamp(20px, 2.5vw, 27px);
+    white-space: nowrap;
+}
+
+.wati-price-box span {
+    display: block;
+    line-height: 1.5;
+}
+
+.wati-price-box small {
+    display: block;
+    line-height: 1.5;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+
+    .wati-price-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .wati-price-box {
+        width: 100%;
+        padding: 18px 12px;
+    }
+
+    .wati-price-box h3 {
+        font-size: 25px;
+    }
+
+    .wati-card {
+        padding: 20px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
 <!-- ================= END WATI AUTOMATION SECTION ================= -->
 
                 
