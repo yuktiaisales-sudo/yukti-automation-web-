@@ -337,6 +337,7 @@
                  <!-- ================= WATI AUTOMATION SECTION ================= -->
 
 <section id="wati-automation" class="wati-section">
+
     <div class="wati-container">
 
         <div class="wati-heading">
@@ -356,10 +357,14 @@
                     <h3>WhatsApp Lead Automation</h3>
                     <p>Smart WhatsApp Enquiry Management</p>
                 </div>
+
                 <div class="wati-icon">💬</div>
             </div>
 
+            <!-- FEATURES -->
+
             <div class="wati-features">
+
                 <h4>Key Features</h4>
 
                 <ul>
@@ -373,9 +378,13 @@
                     <li>Excel-Based Lead Processing Reports</li>
                     <li>Email Summary & Reporting</li>
                 </ul>
+
             </div>
 
+            <!-- PRICING -->
+
             <div class="wati-pricing">
+
                 <h4>Pricing & Plans</h4>
 
                 <div class="wati-price-grid">
@@ -405,7 +414,10 @@
                     WATI subscription and WhatsApp/Meta messaging
                     charges are not included.
                 </p>
+
             </div>
+
+            <!-- BUTTON -->
 
             <div class="wati-footer">
                 <a href="#contact" class="wati-btn">
@@ -414,20 +426,36 @@
             </div>
 
         </div>
+
     </div>
+
 </section>
 
+
 <style>
+
+/* ================= WATI SECTION ================= */
+
 .wati-section {
+    width: min(1200px, calc(100vw - 40px));
+    max-width: 1200px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
     padding: 65px 20px;
     background: #f8fafc;
+    box-sizing: border-box;
     font-family: inherit;
 }
 
 .wati-container {
-    max-width: 1100px;
-    margin: auto;
+    width: 100%;
+    max-width: 1160px;
+    margin: 0 auto;
+    box-sizing: border-box;
 }
+
+/* HEADING */
 
 .wati-heading {
     text-align: center;
@@ -452,13 +480,19 @@
     font-size: 16px;
 }
 
+/* MAIN CARD */
+
 .wati-card {
+    width: 100%;
     background: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 18px;
     padding: 35px;
+    box-sizing: border-box;
     box-shadow: 0 12px 35px rgba(15, 23, 42, 0.07);
 }
+
+/* CARD HEADER */
 
 .wati-card-header {
     display: flex;
@@ -490,6 +524,8 @@
     font-size: 48px;
 }
 
+/* FEATURES */
+
 .wati-features {
     padding: 25px 0;
 }
@@ -498,13 +534,13 @@
 .wati-pricing h4 {
     color: #172554;
     font-size: 19px;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 }
 
 .wati-features ul {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px 25px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 30px;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -512,10 +548,10 @@
 
 .wati-features li {
     color: #475569;
-    font-size: 14px;
+    font-size: 15px;
     position: relative;
     padding-left: 25px;
-    line-height: 1.5;
+    line-height: 1.6;
 }
 
 .wati-features li::before {
@@ -526,20 +562,27 @@
     font-weight: bold;
 }
 
+/* PRICING */
+
 .wati-pricing {
     border-top: 1px solid #e2e8f0;
     padding-top: 25px;
+    width: 100%;
 }
 
 .wati-price-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
 }
 
 .wati-price-box {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
     text-align: center;
-    padding: 22px 12px;
+    padding: 25px 12px;
     border: 1px solid #e2e8f0;
     border-radius: 12px;
     background: #f8fafc;
@@ -551,18 +594,24 @@
 }
 
 .wati-price-box span {
+    display: block;
     color: #64748b;
     font-size: 14px;
+    line-height: 1.5;
 }
 
 .wati-price-box h3 {
     color: #172554;
     font-size: 27px;
-    margin: 12px 0 5px;
+    margin: 14px 0 8px;
+    white-space: nowrap;
 }
 
 .wati-price-box small {
+    display: block;
     color: #64748b;
+    font-size: 13px;
+    line-height: 1.5;
 }
 
 .wati-note {
@@ -572,16 +621,18 @@
     line-height: 1.6;
 }
 
+/* BUTTON */
+
 .wati-footer {
     text-align: center;
-    margin-top: 28px;
+    margin-top: 30px;
 }
 
 .wati-btn {
     display: inline-block;
     background: #2563eb;
     color: #ffffff;
-    padding: 13px 32px;
+    padding: 14px 35px;
     border-radius: 8px;
     text-decoration: none;
     font-weight: 600;
@@ -593,66 +644,27 @@
     color: #ffffff;
 }
 
+/* ================= MOBILE RESPONSIVE ================= */
+
 @media (max-width: 700px) {
+
+    .wati-section {
+        width: calc(100vw - 24px);
+        padding: 40px 12px;
+    }
+
     .wati-card {
-        padding: 22px;
-    }
-
-    .wati-features ul {
-        grid-template-columns: 1fr;
-    }
-
-    .wati-price-grid {
-        grid-template-columns: 1fr;
+        padding: 20px;
     }
 
     .wati-heading h2 {
         font-size: 25px;
     }
-}
 
-
-/* ===== WATI PRICING ALIGNMENT FIX ===== */
-
-.wati-card,
-.wati-pricing,
-.wati-price-grid,
-.wati-price-box {
-    box-sizing: border-box;
-    min-width: 0;
-}
-
-.wati-price-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 15px;
-    width: 100%;
-}
-
-.wati-price-box {
-    width: 100%;
-    padding: 20px 8px;
-    text-align: center;
-    overflow-wrap: break-word;
-}
-
-.wati-price-box h3 {
-    font-size: clamp(20px, 2.5vw, 27px);
-    white-space: nowrap;
-}
-
-.wati-price-box span {
-    display: block;
-    line-height: 1.5;
-}
-
-.wati-price-box small {
-    display: block;
-    line-height: 1.5;
-}
-
-/* Mobile layout */
-@media (max-width: 600px) {
+    .wati-features ul {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
 
     .wati-price-grid {
         grid-template-columns: 1fr;
@@ -660,24 +672,20 @@
     }
 
     .wati-price-box {
-        width: 100%;
-        padding: 18px 12px;
+        padding: 20px 12px;
     }
 
     .wati-price-box h3 {
         font-size: 25px;
     }
 
-    .wati-card {
-        padding: 20px;
-    }
 }
 
 </style>
 
-                
 <!-- ================= END WATI AUTOMATION SECTION ================= -->
 
+                
                 
                 <!-- 5. Custom Workflows -->
                 <div class="feature-card">
