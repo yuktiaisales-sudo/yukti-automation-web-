@@ -863,6 +863,11 @@ function calculateROI() {
                         <input type="tel" name="mobile" placeholder="Mobile Number" class="w-full p-4 rounded-xl bg-slate-800 border-none text-white" required>
                     </div>
                     <input type="email" name="email" placeholder="Your Email Address" class="w-full p-4 rounded-xl bg-slate-800 border-none text-white" required>
+                    <select name="enquiry_type" aria-label="Enquiry type" class="w-full p-4 rounded-xl bg-slate-800 border-none text-white focus:ring-2 focus:ring-blue-500" required>
+                        <option value="" disabled selected>Select Enquiry Type</option>
+                        <option value="Contact For Use">Contact For Use</option>
+                        <option value="Contact for Acquisition">Contact for Acquisition</option>
+                    </select>
                     <textarea name="remarks" placeholder="Description / Specific Requirements" class="w-full p-4 rounded-xl bg-slate-800 border-none text-white h-32 focus:ring-2 focus:ring-blue-500" required></textarea>
                     <button type="submit" id="inquiry-submit-btn" class="w-full bg-blue-600 py-4 rounded-xl font-bold hover:bg-blue-500 transition shadow-2xl tracking-widest uppercase">Submit & Download Demo</button>
                 </form>
